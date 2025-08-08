@@ -1,0 +1,4 @@
+- add mobile gestures for image preview
+- add emoji and special character comparability 
+- add multi font usage
+
